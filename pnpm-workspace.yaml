@@ -1,0 +1,8 @@
+# Settings only; this is a single-package repo, so there is no `packages:`.
+
+# Only resolve releases that are at least a week old (in minutes), transitive
+# dependencies included. Hijacked releases are usually caught and pulled within
+# days. Dependabot's `cooldown` only covers the package it bumps; this also
+# covers everything a lockfile update re-resolves. Dependabot lifts it for
+# security updates.
+minimumReleaseAge: 10080
