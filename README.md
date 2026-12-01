@@ -142,7 +142,7 @@ See [PRIVACY.md](PRIVACY.md) — Ancroo collects no data. All settings, API keys
 
 API keys stay in `chrome.storage.local` and are sent only to the LLM provider you configure. Details, and how to report a vulnerability, are in [SECURITY.md](SECURITY.md).
 
-## Support
+## Feedback
 
 Questions or feedback? Email [support@ancroo.com](mailto:support@ancroo.com) or
 open an [issue](https://github.com/ancroo/ancroo-web/issues).
@@ -162,6 +162,8 @@ This project is built with the following open-source software:
 ## License
 
 MIT — see [LICENSE](LICENSE). The Ancroo name and the anchor logo are not covered by this license and remain the property of the author.
+
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
 
 ## Author
 

@@ -94,11 +94,11 @@ Privacy first: Ancroo collects no analytics, telemetry, or personal data. All se
 
 OPEN SOURCE
 
-Free and open source (MIT licence) — the full source is on GitHub, so you can read exactly what it does before you install it.
+Free and open source (MIT licence) — a private project. The full source is on GitHub, so you can read exactly what it does before you install it.
 
-SUPPORT
+FEEDBACK
 
-Questions or feedback? Email support@ancroo.com — happy to help.
+Questions or feedback? Email support@ancroo.com.
 
 Source code, issues and licence:
 https://github.com/ancroo/ancroo-web
