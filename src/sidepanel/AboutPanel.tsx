@@ -91,7 +91,7 @@ export function AboutPanel({ onClose }: { onClose: () => void }) {
             <span class="text-sm text-yellow-500">★</span>
           </a>
           <a
-            href="mailto:support@ancroo.com"
+            href="mailto:contact@ancroo.com"
             class="flex items-center justify-between px-3 py-2.5 hover:bg-gray-50"
           >
             <span class="text-sm text-gray-900">Send Feedback</span>

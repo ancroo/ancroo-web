@@ -98,7 +98,7 @@ Free and open source (MIT licence) — a private project. The full source is on 
 
 FEEDBACK
 
-Questions or feedback? Email support@ancroo.com.
+Questions or feedback? Email contact@ancroo.com.
 
 Source code, issues and licence:
 https://github.com/ancroo/ancroo-web
@@ -117,7 +117,7 @@ in both.
 | --------------------------- | --------------------------------------------------------------------------------------------- |
 | Homepage URL                | `https://github.com/ancroo/ancroo-web`                                                        |
 | Support URL                 | `https://github.com/ancroo/ancroo-web/issues`                                                 |
-| Contact email (Account tab) | `support@ancroo.com` — the public address for users, never the login of the publisher account |
+| Contact email (Account tab) | `contact@ancroo.com` — the public address for users, never the login of the publisher account |
 
 **Privacy policy URL:**
 
@@ -318,7 +318,7 @@ The About panel links out to several URLs, all of them live:
 
 - **Source / Privacy** → `github.com/ancroo/ancroo-web` (Privacy points at
   `PRIVACY.md` in it).
-- **Send Feedback** → `mailto:support@ancroo.com`.
+- **Send Feedback** → `mailto:contact@ancroo.com`.
 - **Demo** → GitHub Pages URL above.
 - **Rate on Chrome Web Store** → the listing URL above with `/reviews` appended,
   so the link lands directly on the review form.

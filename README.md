@@ -144,7 +144,7 @@ API keys stay in `chrome.storage.local` and are sent only to the LLM provider yo
 
 ## Feedback
 
-Questions or feedback? Email [support@ancroo.com](mailto:support@ancroo.com) or
+Questions or feedback? Email [contact@ancroo.com](mailto:contact@ancroo.com) or
 open an [issue](https://github.com/ancroo/ancroo-web/issues).
 
 ## Acknowledgments
